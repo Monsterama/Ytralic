@@ -1,0 +1,65 @@
+:root{
+
+--video-width: 600px;
+--video-heigth: 400px;
+
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #587c8d;
+  color: rgb(255, 208, 208);
+}
+
+h1 {
+  text-align: start;
+  margin: 20px 0;
+}
+
+#video-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--video-width), 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.video-card {
+  background: #3a3a3a;
+  padding: 3px;
+  
+  margin: 4;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  object-fit: cover;
+}
+
+.video-card img {
+  width: 100%;
+  height: 320px;         /* oder 120px, je nach gewünschter Höhe */
+  object-fit: fill;     /* schneidet ggf. ab, aber füllt das Bild perfekt */
+  display: block;
+  border-radius: 5px;    /* optional, für runde Ecken */
+}
+
+.thumbnail-container,
+.video-card video {
+  width: var(--video-width);
+  height: auto;
+  object-fit: contain;
+  border-radius: 0px;
+  display: grid;
+}
+
+.video-card h3 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 14px;
+  margin-top: 6px;
+  text-align: center;
+}
